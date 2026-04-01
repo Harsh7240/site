@@ -8,14 +8,3 @@ export default defineConfig({
   },
   server: { port: 3000 }
 })
-```
-
-Commit → Vercel will auto-redeploy.
-
----
-
-**Third possibility — Node version mismatch**
-
-On GitHub, create a new file called `.nvmrc` in the root folder with just this content:
-```
-18
